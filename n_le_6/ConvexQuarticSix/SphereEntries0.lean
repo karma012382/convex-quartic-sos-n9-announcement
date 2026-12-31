@@ -1,0 +1,41 @@
+import ConvexQuarticSix.Petals
+import ConvexQuarticSix.Diagrams
+import ConvexQuarticSix.Moments8
+
+/-! Row 0 of the sphere block: each entry is written as a combination of contraction diagrams. -/
+
+namespace S6
+
+open SixTests SOSSeparation Finset SphereMoment
+
+noncomputable section
+
+set_option maxHeartbeats 12000000
+
+set_option maxRecDepth 26000
+
+set_option linter.unnecessarySeqFocus false
+
+set_option linter.unusedTactic false
+
+set_option linter.unusedVariables false
+
+set_option linter.unusedSimpArgs false
+
+lemma s_0_0 (T : Q6) (hu : T.Normal 1) (y : X) :
+    pairS T y 0 0 = (10160640:ℝ) * z0 T y + (1935360:ℝ) * z1 T y := by
+  refine Eq.trans (b:=E T (fun a b c => (53760:ℝ) * ((d y a)^4 * (d b b)^2 * (d c c)^2) + (161280:ℝ) * (d y y * (d y a)^2 * d a a * (d b b)^2 * (d c c)^2) + (20160:ℝ) * ((d y y)^2 * (d a a)^2 * (d b b)^2 * (d c c)^2))) ?_ ?_
+  · unfold pairS; apply congrArg (E T); funext a b c
+    refine Eq.trans (b:=((d b b)^2 * (d c c)^2 / 36:ℝ) * sphere 6 (fun x => (d y x)^4 * (d a x)^4)) ?_ ?_
+    · rw [← avl];apply congrArg (sphere 6);funext x
+      simp only [petal,Matrix.cons_val,Fin.reduceFinMk,Fin.zero_eta,dc a y,dc b y,dc b a,dc c y,dc c a,dc c b]
+      ring
+    · rw [w4400 y a b c]
+      try simp only [dc a y,dc b y,dc b a,dc c y,dc c a,dc c b]
+      all_goals ring
+  · simp only [ea,el,g69 T hu y,g15 T hu y,g0 T hu y]
+    all_goals ring
+
+end
+
+end S6

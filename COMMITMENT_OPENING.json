@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-31",
+  "v1_announcement_doi": "10.5281/zenodo.25831666",
+  "scheme": "SHA256(bytes.fromhex(salt_hex) || archive_bytes)",
+  "openings": {
+    "n_le_6": {
+      "archive": "archives/convex-quartic-six-lean4.zip",
+      "archive_sha256": "dc2fa8cdf3d38cad3ab52c8eec54cdf40fd84a4e202d0489942fe24404b03a02",
+      "salt_hex": "1c7bc84a18958983884348b846921a19542fa55c9430f4fae2497bad6b52100d",
+      "commitment": "216c5a309682c90c986fc4c85b8235c0b65ac287b0448d4a97b60e528e1f445e"
+    },
+    "n_7_to_9": {
+      "archive": "archives/convex9_bundle_v1.zip",
+      "archive_sha256": "6f70897cd4652a1ab52fc5954775a223980735811f449375bb5e863d111da3dc",
+      "salt_hex": "9d1f50a35d687521e72778c03d5a8af653917715aa1cc272a7db9f24624b7090",
+      "commitment": "14d7794150cbacd1928d0d55e22e7eb6f0febf0ef92cedbc66152f9c0b8d70d2"
+    }
+  }
+}
