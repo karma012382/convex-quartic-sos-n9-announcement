@@ -1,0 +1,61 @@
+{
+  "title": "Convex quartic forms in at most nine variables are sums of squares (Result Announcement and Cryptographic Commitments)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-31",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151",
+      "type": "ContactPerson"
+    }
+  ],
+  "notes": "Kangsu Kim · KARMA082@proton.me",
+  "keywords": [
+    "convex forms",
+    "sums of squares",
+    "quartic forms",
+    "real algebraic geometry",
+    "Lean 4",
+    "Nanoda",
+    "cryptographic commitment"
+  ],
+  "description": "<p><strong>Theorem.</strong> Every convex quartic form in n ≤ 9 real variables is a sum of squares of quadratic forms. Consequently, a convex quartic form in any number of variables becomes a sum of squares when restricted to a subspace of dimension at most nine.</p><p>Combined with the 60-variable convex non-SOS quartic published by TheNitromeFan (GitHub, commit 5408b19, 30 December 2026 UTC), the threshold dimension n₄ satisfies <strong>10 ≤ n₄ ≤ 60</strong>.</p><p><strong>Verification status:</strong> n ≤ 6 is proved in Lean 4, rechecked with the independent kernel Nanoda, and audited internally with a separate AI model (n ≤ 5 is public at doi:10.5281/zenodo.25673474). The range 7 ≤ n ≤ 9 has a written proof and exact integer certificates that both passed a separate internal audit with a different AI model (not formalized in Lean).</p><p><strong>Independent salted SHA-256 commitments</strong> (distinct 32-byte secret random prefixes followed by archive bytes):<br>n ≤ 6 (Lean 4 and Nanoda archive): <code>216c5a309682c90c986fc4c85b8235c0b65ac287b0448d4a97b60e528e1f445e</code><br>7 ≤ n ≤ 9 (written proof, integer certificates and verifier archive): <code>14d7794150cbacd1928d0d55e22e7eb6f0febf0ef92cedbc66152f9c0b8d70d2</code></p><p>Research contact · KARMA082@proton.me · ORCID 0009-0003-3133-8151 · MIT License.</p><p><strong>AI-assisted research disclosure.</strong> Large language models (Claude Opus, Gemini and GPT/Codex) were used in proof search, exact verification, Lean 4 formalization and drafting. I directed the research, reviewed all results, and take full responsibility for the content.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1909.07546",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0910.0656",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2105.08432",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.25673474",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/karma012382/convex-quartic-sos-n9-announcement",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

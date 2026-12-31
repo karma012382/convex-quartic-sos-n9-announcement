@@ -1,0 +1,19 @@
+{
+  "version": "dual_v1",
+  "date": "2026-12-31",
+  "scheme": "SHA256(salt || archive), independent 32-byte secret random salts",
+  "commitments": {
+    "n_le_6": {
+      "scope": "n <= 6 (Lean 4 + Nanoda archive)",
+      "salt_version": "n6_v1",
+      "commitment": "216c5a309682c90c986fc4c85b8235c0b65ac287b0448d4a97b60e528e1f445e"
+    },
+    "n_7_to_9": {
+      "scope": "7 <= n <= 9 (written proof, integer certificates, verifier archive)",
+      "salt_version": "v1",
+      "commitment": "14d7794150cbacd1928d0d55e22e7eb6f0febf0ef92cedbc66152f9c0b8d70d2"
+    }
+  },
+  "H_6": "216c5a309682c90c986fc4c85b8235c0b65ac287b0448d4a97b60e528e1f445e",
+  "H_79": "14d7794150cbacd1928d0d55e22e7eb6f0febf0ef92cedbc66152f9c0b8d70d2"
+}
